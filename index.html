@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChristAtech Limited | Wardrobes and Kitchen Cabinets in Abuja</title>
+<meta name="description" content="Wardrobes, kitchen cabinets and shop fittings made to your space in Abuja. 10 years of experience. Christmas orders open.">
+<meta property="og:title" content="ChristAtech Limited - Christmas orders open">
+<meta property="og:description" content="Wardrobes made to your space in Abuja. 3-door wardrobe now N180,000.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0f3d2e; --green2:#165a43; --ink:#14211b; --cream:#fbf6ea; --paper:#fffdf7;
+  --gold:#d9a441; --gold2:#f0c96b; --red:#b3262e; --muted:#5d6b63; --line:#e8dfc8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.12}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+
+/* top ribbon */
+.ribbon{background:var(--red);color:#fff;text-align:center;font-size:13.5px;font-weight:600;padding:9px 14px;letter-spacing:.2px}
+
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#1d6e53 0%,transparent 60%),var(--green);color:#fff;padding:26px 0 46px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(240,201,107,.08)}
+.hero:before{width:340px;height:340px;right:-120px;top:-100px}
+.hero:after{width:220px;height:220px;left:-90px;bottom:-80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px;margin-bottom:20px}
+.brand .dot{width:34px;height:34px;border-radius:10px;background:var(--gold);color:var(--green);display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:800}
+.hero-grid{display:grid;gap:26px;position:relative;z-index:1}
+.photo{position:relative;border-radius:22px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.photo img{width:100%;height:auto}
+.photo .tag{position:absolute;left:12px;bottom:12px;background:rgba(15,61,46,.88);color:#fff;font-size:12.5px;padding:6px 11px;border-radius:999px;border:1px solid rgba(240,201,107,.6)}
+.eyebrow{color:var(--gold2);font-weight:600;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:10px}
+.hero h1{font-size:clamp(34px,8vw,56px);font-weight:800;margin-bottom:14px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p.lead{color:#d6e6dd;font-size:17px;max-width:520px;margin-bottom:22px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.stats span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 12px;border-radius:999px;font-size:13.5px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:14px;font-weight:700;font-size:15.5px;border:2px solid transparent;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.wa{background:#25d366;color:#06331a}
+.btn.ig{background:transparent;color:#fff;border-color:var(--gold)}
+.btn.dark{background:var(--green);color:#fff}
+.btn.line{background:transparent;color:var(--green);border-color:var(--green)}
+.btn.sm{padding:11px 15px;font-size:14px;border-radius:12px}
+
+/* sections */
+section{padding:46px 0}
+.kicker{color:var(--red);font-weight:700;font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:8px}
+h2.title{font-size:clamp(28px,6vw,40px);color:var(--green);margin-bottom:8px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:26px}
+
+/* product cards */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-bottom:26px;box-shadow:0 10px 30px rgba(20,33,27,.07)}
+.gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px;background:#efe6cf;-webkit-overflow-scrolling:touch}
+.gallery img{height:380px;width:auto;border-radius:14px;scroll-snap-align:center;flex:0 0 auto;cursor:zoom-in}
+.gallery.land img{height:300px}
+.body{padding:20px 20px 24px}
+.body h3{font-size:26px;color:var(--green);margin-bottom:6px}
+.body p{color:var(--muted);margin-bottom:14px}
+.price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:4px 0 6px}
+.price{font-family:'Fraunces',serif;font-weight:800;font-size:38px;color:var(--green)}
+.was{font-size:20px;color:#8b8b8b;text-decoration:line-through}
+.badge{background:var(--red);color:#fff;font-weight:700;font-size:12.5px;padding:5px 10px;border-radius:999px}
+.badge.gold{background:var(--gold);color:#3a2a05}
+.note{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.ribbon-tag{display:inline-block;background:var(--green);color:var(--gold2);font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+
+/* more work grid */
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+.mini{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.mini img{width:100%;aspect-ratio:16/10;object-fit:cover;cursor:zoom-in}
+.mini .b{padding:14px 16px 16px}
+.mini h4{font-family:'Fraunces',serif;font-size:19px;color:var(--green);margin-bottom:2px}
+.mini .dm{display:inline-block;background:#fff3d6;color:#7a5410;border:1px dashed var(--gold);font-weight:600;font-size:13px;padding:5px 10px;border-radius:10px;margin:8px 0 12px}
+.mini .row{display:flex;gap:8px;flex-wrap:wrap}
+
+.mini.tall img{aspect-ratio:4/5;object-fit:cover}
+.mini .d{color:var(--muted);font-size:14px;margin:4px 0 0}
+/* steps */
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px}
+.step b.n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--green);color:var(--gold2);display:grid;place-items:center;font-family:'Fraunces',serif;font-size:18px}
+.step p{color:var(--muted);font-size:15px}
+
+/* footer cta */
+.cta{background:var(--green);color:#fff;border-radius:28px;padding:34px 22px;text-align:center;margin-bottom:10px}
+.cta h2{font-size:clamp(26px,6vw,38px);margin-bottom:10px}
+.cta h2 em{font-style:normal;color:var(--gold2)}
+.cta p{color:#d6e6dd;margin-bottom:20px}
+.cta .btns{justify-content:center}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:22px 0 90px}
+
+/* sticky whatsapp */
+.float{position:fixed;right:14px;bottom:14px;z-index:30;background:#25d366;color:#06331a;font-weight:700;padding:13px 18px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);display:flex;gap:8px;align-items:center}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(8,18,13,.93);display:none;align-items:center;justify-content:center;z-index:50;padding:14px}
+.lb.on{display:flex}
+.lb img{max-height:92vh;border-radius:12px}
+
+@media(min-width:760px){
+  .hero-grid{grid-template-columns:1fr 1fr;align-items:center;gap:44px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .card.split{display:grid;grid-template-columns:1.1fr 1fr}
+  .card.split .gallery{height:100%;align-items:center}
+  .gallery img{height:460px}
+  .gallery.land img{height:340px}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon">🎄 Christmas orders are open. Wardrobes and kitchen cabinets made in Abuja 🎁</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="dot">C</span> ChristAtech Limited</div>
+    <div class="hero-grid">
+      <div class="photo">
+        <img src="img/hero.jpg" alt="The ChristAtech Limited carpenter in a Santa hat">
+        <span class="tag">🎅 Merry Christmas from ChristAtech</span>
+      </div>
+      <div>
+        <div class="eyebrow">Made in Abuja</div>
+        <h1>Furniture built <em>to fit your space.</em></h1>
+        <p class="lead">Wardrobes, kitchen cabinets and shop fittings. Every measurement, cut and finish done by hand with 10 years of experience.</p>
+        <div class="stats"><span>10 years experience</span><span>Made to measure</span><span>Abuja</span></div>
+        <div class="btns">
+          <a class="btn wa" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20want%20to%20order%20a%20wardrobe." target="_blank" rel="noopener">💬 Order on WhatsApp</a>
+          <a class="btn ig" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">📩 DM on Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="wardrobes">
+  <div class="kicker">Christmas prices</div>
+  <h2 class="title">Wardrobes ready to order</h2>
+  <p class="sub">Real jobs we built. Size, colour and inside layout are agreed with you before we start.</p>
+
+  <!-- THREE DOOR -->
+  <article class="card split">
+    <div class="gallery" data-lb>
+      <img src="img/three-1.jpg" alt="Three-door wardrobe with open shelves and two drawers" loading="lazy">
+      <img src="img/three-2.jpg" alt="Three-door wardrobe, front view" loading="lazy">
+      <img src="img/three-3.jpg" alt="Three-door wardrobe with shelves on the left" loading="lazy">
+      <img src="img/three-4.jpg" alt="Three-door wardrobe with two drawers below" loading="lazy">
+    </div>
+    <div class="body">
+      <span class="ribbon-tag">3 DOORS</span>
+      <h3>Three-door wardrobe with shelves and drawers</h3>
+      <div class="price-row">
+        <span class="price">₦180,000</span>
+        <span class="was">₦190,000</span>
+        <span class="badge">Christmas discount</span>
+      </div>
+      <p class="note">Discount price is the last price.</p>
+      <p>One tall door with open shelves on the left, a double door in the middle for hanging clothes, and two deep drawers below.</p>
+      <div class="btns">
+        <a class="btn wa sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20want%20the%203-door%20wardrobe%20with%20shelves%20and%20drawers%20(%E2%82%A6180%2C000)." target="_blank" rel="noopener">💬 Order this</a>
+        <a class="btn line sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- TWO DOOR -->
+  <article class="card split">
+    <div class="gallery" data-lb>
+      <img src="img/two-1.jpg" alt="Tall two-door wardrobe with top cupboards" loading="lazy">
+      <img src="img/two-2.jpg" alt="Tall two-door wardrobe in the corner of a room" loading="lazy">
+      <img src="img/two-3.jpg" alt="Two-door wardrobe with open shelves beside it" loading="lazy">
+      <img src="img/two-4.jpg" alt="Tall wardrobe with upper cupboards" loading="lazy">
+    </div>
+    <div class="body">
+      <span class="ribbon-tag">2 DOORS</span>
+      <h3>Two-door wardrobe</h3>
+      <div class="price-row">
+        <span class="price">₦160,000</span>
+        <span class="badge gold">Fixed price</span>
+      </div>
+      <p class="note">Made to the size of your room.</p>
+      <p>A clean full-height wardrobe with slim black handles. Upper cupboards use the height of the room for bags and bedding.</p>
+      <div class="btns">
+        <a class="btn wa sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20want%20the%202-door%20wardrobe%20(%E2%82%A6160%2C000)." target="_blank" rel="noopener">💬 Order this</a>
+        <a class="btn line sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section id="more" style="padding-top:6px">
+  <div class="kicker">More of our work</div>
+  <h2 class="title">Kitchen cabinets and drawers</h2>
+  <p class="sub">Prices depend on size and finish. DM us to confirm your price.</p>
+
+  <div class="grid" data-lb>
+    <div class="mini"><img src="img/more-1.jpg" alt="Kitchen base cabinet with doors and a shelf" loading="lazy"><div class="b"><h4>Kitchen base cabinet</h4><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20please%20confirm%20the%20price%20for%20the%20kitchen%20base%20cabinet." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+    <div class="mini"><img src="img/more-2.jpg" alt="Wall-hung kitchen cabinets" loading="lazy"><div class="b"><h4>Wall-hung kitchen cabinets</h4><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20please%20confirm%20the%20price%20for%20wall-hung%20kitchen%20cabinets." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+    <div class="mini"><img src="img/more-3.jpg" alt="Kitchen cabinets with finished doors and drawers" loading="lazy"><div class="b"><h4>Cabinet with doors and drawers</h4><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20please%20confirm%20the%20price%20for%20the%20cabinet%20with%20doors%20and%20drawers." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+    <div class="mini"><img src="img/more-4.jpg" alt="Drawer cabinet during installation" loading="lazy"><div class="b"><h4>Drawer cabinet</h4><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20please%20confirm%20the%20price%20for%20the%20drawer%20cabinet." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+    <div class="mini"><img src="img/more-5.jpg" alt="Cabinet frame with drawers pulled open" loading="lazy"><div class="b"><h4>Cabinet with deep drawers</h4><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20please%20confirm%20the%20price%20for%20the%20cabinet%20with%20deep%20drawers." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+    <div class="mini"><img src="img/more-6.jpg" alt="Three-drawer unit in light wood finish" loading="lazy"><div class="b"><h4>Three-drawer unit</h4><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20please%20confirm%20the%20price%20for%20the%20three-drawer%20unit." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:6px">
+  <div class="kicker">Our work</div>
+  <h2 class="title">On site and at work</h2>
+  <p class="sub">Real photos from our jobs: wardrobe frames and a full boutique fitting.</p>
+  <div class="grid" data-lb>
+    <div class="mini tall"><img src="img/o1.jpg" alt="Ready to build for you" loading="lazy"><div class="b"><h4>Ready to build for you</h4><p class="d">Drill in hand and ready for your project. Tell us what you want made.</p><div class="row" style="margin-top:10px"><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20saw%20your%20work%20photo%3A%20Ready%20to%20build%20for%20you%20and%20I%20want%20something%20made." target="_blank" rel="noopener">Order something like this</a></div></div></div><div class="mini tall"><img src="img/o2.jpg" alt="Careful hands on every panel" loading="lazy"><div class="b"><h4>Careful hands on every panel</h4><p class="d">Fitting parts on site while the wardrobe frame goes up.</p><div class="row" style="margin-top:10px"><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20saw%20your%20work%20photo%3A%20Careful%20hands%20on%20every%20panel%20and%20I%20want%20something%20made." target="_blank" rel="noopener">Order something like this</a></div></div></div><div class="mini tall"><img src="img/o3.jpg" alt="Wardrobe frame taking shape" loading="lazy"><div class="b"><h4>Wardrobe frame taking shape</h4><p class="d">Open shelves and a wide hanging section being installed.</p><div class="row" style="margin-top:10px"><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20saw%20your%20work%20photo%3A%20Wardrobe%20frame%20taking%20shape%20and%20I%20want%20something%20made." target="_blank" rel="noopener">Order something like this</a></div></div></div><div class="mini tall"><img src="img/o4.jpg" alt="Boutique fitting, front view" loading="lazy"><div class="b"><h4>Boutique fitting, front view</h4><p class="d">Hanging rails on both sides, drawers below and a centre shelf stand, during installation.</p><div class="row" style="margin-top:10px"><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20saw%20your%20work%20photo%3A%20Boutique%20fitting%2C%20front%20view%20and%20I%20want%20something%20made." target="_blank" rel="noopener">Order something like this</a></div></div></div><div class="mini tall"><img src="img/o5.jpg" alt="Inside the boutique fitting" loading="lazy"><div class="b"><h4>Inside the boutique fitting</h4><p class="d">Rails, shelves, lower drawers and a marble-finish counter, made for displaying clothes.</p><div class="row" style="margin-top:10px"><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20saw%20your%20work%20photo%3A%20Inside%20the%20boutique%20fitting%20and%20I%20want%20something%20made." target="_blank" rel="noopener">Order something like this</a></div></div></div>
+  </div>
+</section>
+
+<section id="styles" style="padding-top:6px">
+  <div class="kicker">Pick a style</div>
+  <h2 class="title">Wardrobe styles we can build for you</h2>
+  <p class="sub">These are style reference photos to help you choose, not pictures of our finished jobs. Size, colour and inside layout are agreed with you. DM us to confirm the price.</p>
+  <div class="grid" data-lb>
+    <div class="mini tall"><img src="img/w1.jpg" alt="Marble-finish wardrobe with shoe shelves" loading="lazy"><div class="b"><h4>Marble-finish wardrobe with shoe shelves</h4><p class="d">Two lockable doors, a bottom drawer and open shelves at the side for shoes.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Marble-finish%20wardrobe%20with%20shoe%20shelves.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w2.jpg" alt="Wardrobe and display wall in light wood" loading="lazy"><div class="b"><h4>Wardrobe and display wall in light wood</h4><p class="d">Three doors, drawers and open cubes in one unit for clothes, books and décor.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Wardrobe%20and%20display%20wall%20in%20light%20wood.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w3.jpg" alt="Walnut wardrobe with open organiser" loading="lazy"><div class="b"><h4>Walnut wardrobe with open organiser</h4><p class="d">Hanging rail, a column of shelves and pull-out trays behind full-height doors.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Walnut%20wardrobe%20with%20open%20organiser.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w4.jpg" alt="Three-section wardrobe on legs" loading="lazy"><div class="b"><h4>Three-section wardrobe on legs</h4><p class="d">Space for folded items and hanging clothes, with deep drawers below.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Three-section%20wardrobe%20on%20legs.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w5.jpg" alt="Tall wardrobe with top boxes" loading="lazy"><div class="b"><h4>Tall wardrobe with top boxes</h4><p class="d">Upper cupboards use the height of the room for bags and bedding.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Tall%20wardrobe%20with%20top%20boxes.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w6.jpg" alt="Floor-to-ceiling arched wardrobe" loading="lazy"><div class="b"><h4>Floor-to-ceiling arched wardrobe</h4><p class="d">A full wall of storage with a narrow open shelf in the middle.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Floor-to-ceiling%20arched%20wardrobe.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w7.jpg" alt="Wood and glass-door wardrobe" loading="lazy"><div class="b"><h4>Wood and glass-door wardrobe</h4><p class="d">Long black handles, a glass section for display and two drawers.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Wood%20and%20glass-door%20wardrobe.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w8.jpg" alt="Simple two-door wardrobe" loading="lazy"><div class="b"><h4>Simple two-door wardrobe</h4><p class="d">A clean design with two wide drawers. A good fit for smaller rooms.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Simple%20two-door%20wardrobe.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w9.jpg" alt="Four-door wardrobe in rose" loading="lazy"><div class="b"><h4>Four-door wardrobe in rose</h4><p class="d">Painted finish with two drawers. Tell us the colour you want.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Four-door%20wardrobe%20in%20rose.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w10.jpg" alt="White arched wardrobe with mirrors" loading="lazy"><div class="b"><h4>White arched wardrobe with mirrors</h4><p class="d">Arched door detail and mirrored centre doors for dressing.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20White%20arched%20wardrobe%20with%20mirrors.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="mini tall"><img src="img/w11.jpg" alt="Walk-in wardrobe with lit shelves" loading="lazy"><div class="b"><h4>Walk-in wardrobe with lit shelves</h4><p class="d">Glass doors and lighted shoe shelves for a dressing room.</p><span class="dm">Price: DM to confirm</span><div class="row"><a class="btn dark sm" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">DM on Instagram</a><a class="btn line sm" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20am%20interested%20in%20this%20style%3A%20Walk-in%20wardrobe%20with%20lit%20shelves.%20Please%20send%20me%20the%20price." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+  </div>
+</section>
+
+<section id="order" style="padding-top:10px">
+  <div class="kicker">Simple process</div>
+  <h2 class="title">How to order</h2>
+  <p class="sub">Three steps, and we handle the rest.</p>
+  <div class="steps">
+    <div class="step"><b class="n">1</b><div><h3 style="font-size:18px;color:var(--green)">Choose a style</h3><p>Pick one from this page or send us a picture of what you want.</p></div></div>
+    <div class="step"><b class="n">2</b><div><h3 style="font-size:18px;color:var(--green)">Send your measurements</h3><p>Width, height and depth of your space.</p></div></div>
+    <div class="step"><b class="n">3</b><div><h3 style="font-size:18px;color:var(--green)">Agree and we build</h3><p>Colour, inside layout and price are confirmed with you.</p></div></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="cta">
+    <h2>Get your furniture in time for <em>Christmas</em></h2>
+    <p>Order early so your wardrobe is ready for the festive season.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20want%20to%20order%20a%20wardrobe." target="_blank" rel="noopener">💬 +234 703 313 3784</a>
+      <a class="btn ig" href="https://www.instagram.com/abujacelebritycarpenter/" target="_blank" rel="noopener">@abujacelebritycarpenter</a>
+      <a class="btn ig" href="https://www.tiktok.com/@christarinze8902" target="_blank" rel="noopener">TikTok @christarinze8902</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© ChristAtech Limited · Abuja, Nigeria · 10 years of furniture-making</footer>
+
+<a class="float" href="https://wa.me/2347033133784?text=Hello%20ChristAtech%2C%20I%20want%20to%20order." target="_blank" rel="noopener">💬 Chat</a>
+
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  document.querySelectorAll('[data-lb] img').forEach(function(i){
+    i.addEventListener('click',function(){lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('on');});
+  });
+  lb.addEventListener('click',function(){lb.classList.remove('on');});
+</script>
+</body>
+</html>
